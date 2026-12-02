@@ -52,8 +52,3 @@
   de `String.toUpperCase()` no todo, mantendo o fluxo de `char[]` da questao.
   (Caracteres fora do BMP nao sao tratados como um unico code point; mesma
   limitacao do codigo original baseado em `char[]`.)
-
-## Ajustes humanos sobre a saida da IA
-
-Solucao produzida com auxilio de IA e verificada por execucao real
-(`javac` + `java`). Nenhum ajuste adicional pendente.
